@@ -1,0 +1,11 @@
+name = "gizikalk-ai-proxy"
+main = "src/index.ts"
+compatibility_date = "2026-01-01"
+
+[vars]
+ALLOWED_ORIGIN = "https://gizikalk.github.io"
+GEMINI_MODEL = "gemini-2.5-flash"
+MAX_IMAGE_BYTES = "4194304"
+
+# Set secrets via:
+#   npx wrangler secret put GEMINI_API_KEY
