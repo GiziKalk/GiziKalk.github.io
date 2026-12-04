@@ -23,7 +23,7 @@ Kalkulator gizi untuk makanan, minuman, dan resep. Setiap angka bisa ditelusuri 
 
 1. Buka **AI Food Scanner**, lalu ambil foto atau pilih dari galeri. Pakai cahaya terang dan pastikan seluruh piring terlihat.
 2. GiziKalk memeriksa kualitas foto. Bila terlalu gelap, terlalu terang, atau buram, Anda diminta mengambil ulang.
-3. Setiap makanan yang terdeteksi muncul sebagai kartu. Periksa nama dan cara olahnya. Bila ragu, pilih pembacaan lain atau cari makanan lain di basis data.
+3. Setiap makanan yang terdeteksi muncul sebagai kartu dan ditandai di foto. Periksa nama dan cara olahnya. Bila ragu, pilih pembacaan lain atau cari makanan lain di basis data. Bila semuanya sudah sesuai, satu tombol mengonfirmasi semua nama dan cara olah sekaligus.
 4. Isi **berat atau volume**, sebaiknya dari timbangan. Tanpa berat, item tidak dihitung.
 5. Tekan **Nama dan cara olah sudah benar**. Item berstatus *Siap disimpan* masuk ke total, dan hanya item seperti itu yang bisa disimpan ke Catatan Harian.
 

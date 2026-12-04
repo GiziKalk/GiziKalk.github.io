@@ -12,7 +12,8 @@
     "typecheck": "tsc --noEmit",
     "build:e2e": "vite build --mode e2e --outDir dist-e2e",
     "verify": "npm run typecheck && npm test && npm run build",
-    "eval:detection": "node scripts/evaluate-detection.mjs"
+    "eval:detection": "node scripts/evaluate-detection.mjs",
+    "build:worker": "node scripts/build-worker.mjs"
   },
   "dependencies": {
     "@fontsource-variable/manrope": "^5.3.0",

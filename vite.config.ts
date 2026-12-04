@@ -65,6 +65,7 @@ self.addEventListener('fetch', (event) => {
 }
 
 export default defineConfig({
+  define: { __BUILD_TIME__: JSON.stringify(`${new Date().toISOString().slice(0, 16).replace('T', ' ')} UTC`) },
   base,
   plugins: [react(), offlineServiceWorker()],
   build: {
